@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f6f7fb" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <title>CLI &amp; Docs — rick.exe ASCII Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="webgl-bg" aria-hidden="true"></canvas>
+
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand-link">
+          <img src="assets/logo.png" alt="rick.exe logo" class="brand-logo-img" />
+          <span class="brand-text">
+            <span class="brand-name">rick<span class="brand-grad">.exe</span></span>
+            <span class="brand-sub">ASCII STUDIO</span>
+          </span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary">
+          <a href="index.html" class="nav-link">Studio</a>
+          <a href="showcase.html" class="nav-link">Showcase</a>
+          <a href="docs.html" class="nav-link active">CLI &amp; Docs</a>
+          <a href="about.html" class="nav-link">About</a>
+        </nav>
+
+        <a href="https://github.com/riCk97306" target="_blank" rel="noopener noreferrer" class="header-cta">GITHUB ↗</a>
+      </div>
+    </header>
+
+    <main class="main-container">
+      <section class="page-hero">
+        <span class="eyebrow">03 / PYTHON CLI ENGINE</span>
+        <h1 class="hero-title">Run offline with <em>ascii_media.py</em>.</h1>
+        <p class="hero-lead">Need lossless H.264 MP4 encoding with original audio preserved? Use the Python CLI script on Windows, macOS, or Linux.</p>
+      </section>
+
+      <section class="grid-2">
+        <article class="card info-card">
+          <span class="tag-num">COMMAND 01</span>
+          <h3>Interactive File Picker + Style Prompt</h3>
+          <p>Run without arguments to open a file dialog and choose Color or B&amp;W.</p>
+          <div class="code-box">
+            <button type="button" class="copy-btn" data-copy="python ascii_media.py">COPY</button>
+            <code>python ascii_media.py</code>
+          </div>
+        </article>
+
+        <article class="card info-card">
+          <span class="tag-num">COMMAND 02</span>
+          <h3>Image → PNG + 15s Moving Video</h3>
+          <p>Saves both the static ASCII image and a 15-second moving-character MP4.</p>
+          <div class="code-box">
+            <button type="button" class="copy-btn" data-copy="python ascii_media.py portrait.jpg --seconds 15">COPY</button>
+            <code>python ascii_media.py portrait.jpg --seconds 15</code>
+          </div>
+        </article>
+
+        <article class="card info-card">
+          <span class="tag-num">COMMAND 03</span>
+          <h3>Black &amp; White Monochrome</h3>
+          <p>Pass <code>--bw</code> for crisp white-on-black terminal style.</p>
+          <div class="code-box">
+            <button type="button" class="copy-btn" data-copy="python ascii_media.py portrait.jpg --bw">COPY</button>
+            <code>python ascii_media.py portrait.jpg --bw</code>
+          </div>
+        </article>
+
+        <article class="card info-card">
+          <span class="tag-num">COMMAND 04</span>
+          <h3>Video → 15s ASCII Video + Audio</h3>
+          <p>Converts any video into ASCII and preserves its audio track using FFmpeg.</p>
+          <div class="code-box">
+            <button type="button" class="copy-btn" data-copy="python ascii_media.py clip.mp4 --seconds 15">COPY</button>
+            <code>python ascii_media.py clip.mp4 --seconds 15</code>
+          </div>
+        </article>
+      </section>
+
+      <section class="card info-card">
+        <span class="tag-num">DEPENDENCIES</span>
+        <h3>Requirements for Python CLI</h3>
+        <div class="code-box">
+          <button type="button" class="copy-btn" data-copy="pip install opencv-python pillow numpy">COPY</button>
+          <code>pip install opencv-python pillow numpy</code>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-top">
+          <div class="footer-users" title="Total studio visitors">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span class="users-label">TOTAL USERS</span>
+            <span class="users-digits" data-user-count>0127</span>
+          </div>
+          <div class="footer-socials">
+            <a class="f-social" href="https://www.instagram.com/rick.exe_01_11/?hl=en" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5a5 5 0 1 0 5 5 5 5 0 0 0-5-5zm0 2.2A2.8 2.8 0 1 1 9.2 12 2.8 2.8 0 0 1 12 9.2zM17.5 6.2a1.1 1.1 0 1 0 1.1 1.1 1.1 1.1 0 0 0-1.1-1.1z"/></svg>
+              INSTAGRAM
+            </a>
+            <a class="f-social" href="https://github.com/riCk97306" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+              GITHUB
+            </a>
+            <a class="f-social" href="https://www.reddit.com/user/ricK_ghSH/submitted/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm5.8 11.1a1.5 1.5 0 0 1-.4 1c0 2.1-2.4 3.8-5.4 3.8s-5.4-1.7-5.4-3.8a1.5 1.5 0 0 1 .4-2.6 1.4 1.4 0 0 1 1 .4 6.6 6.6 0 0 1 3.6-1.2l.7-3.2a.4.4 0 0 1 .5-.3l2.3.5a1 1 0 1 1-.2.8l-1.9-.4-.6 2.7a6.6 6.6 0 0 1 3.5 1.2 1.4 1.4 0 0 1 1.9 1.1zM9.8 12.6a1 1 0 1 0 1 1 1 1 0 0 0-1-1zm4.4 0a1 1 0 1 0 1 1 1 1 0 0 0-1-1zm-4.3 2.9a3.5 3.5 0 0 0 4.2 0 .4.4 0 1 0-.5-.6 2.7 2.7 0 0 1-3.2 0 .4.4 0 1 0-.5.6z"/></svg>
+              REDDIT
+            </a>
+          </div>
+        </div>
+        <div class="footer-copy">
+          <span>RICK.EXE // ASCII STUDIO</span>
+          <span>PHONE &amp; DESKTOP EDITION</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <nav class="mobile-nav" aria-label="Mobile Navigation">
+    <a href="index.html" class="mnav-item"><span class="mnav-dot"></span>Studio</a>
+    <a href="showcase.html" class="mnav-item"><span class="mnav-dot"></span>Showcase</a>
+    <a href="docs.html" class="mnav-item active"><span class="mnav-dot"></span>Docs</a>
+    <a href="about.html" class="mnav-item"><span class="mnav-dot"></span>About</a>
+  </nav>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="common.js"></script>
+</body>
+</html>

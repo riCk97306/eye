@@ -1,0 +1,21 @@
+# Ignore personal media & generated outputs
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.gif
+*_ascii.*
+*.jpg
+*.jpeg
+*.webp
+*.bmp
+*.png
+!assets/logo.png
+
+# Python & OS files
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log
